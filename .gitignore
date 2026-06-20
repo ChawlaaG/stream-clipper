@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build output
+dist/
+build/
+.next/
+out/
+
+# Secrets
+.env
+.env.*
+*.env
+.env.local
+.env.production
+.env.development
+config.php
+config.secrets.php
+db.php
+db_connect.php
+
+# OS
+.DS_Store
+Thumbs.db
+*.log

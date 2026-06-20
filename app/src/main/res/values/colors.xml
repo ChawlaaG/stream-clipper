@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_dark">#FF0D1117</color>
+    <color name="surface_dark">#FF161B22</color>
+    <color name="stream_bg">#FF1A1A2E</color>
+    <color name="text_primary">#FFE6EDF3</color>
+    <color name="text_secondary">#FF8B949E</color>
+    <color name="text_hint">#FF484F58</color>
+    <color name="accent_blue">#FF58A6FF</color>
+    <color name="accent_green">#FF3FB950</color>
+    <color name="clip_button">#FFDA3633</color>
+    <color name="recording_active">#FF3FB950</color>
+    <color name="recording_inactive">#FF8B949E</color>
+</resources>
